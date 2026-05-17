@@ -2,7 +2,7 @@
 
 ## What is this?
 
-This repository helps **contrubutors** get paid for their open source contributions.
+This repository helps **contributors** get paid for their open source contributions.
 
 ## How it works
 
